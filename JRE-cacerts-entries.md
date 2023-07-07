@@ -1,3 +1,5 @@
+Default jdk public-keystore
+
 ```bash
 keytool -list -keystore $JAVA_HOME/jre/lib/security/cacerts  --storepass changeit
 Enter keystore password:  
